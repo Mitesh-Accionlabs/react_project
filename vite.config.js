@@ -8,5 +8,8 @@ export default defineConfig({
   plugins: [react(), eslint()],
   server:{
     port: 5173, // Specify your desired port here
+    watch: {
+      usePolling: true,
+    },
   }
 });
